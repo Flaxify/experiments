@@ -1,0 +1,3 @@
+# The quine is byte-sensitive: do not normalize its line endings.
+SATAN.c -text
+*.jpg binary
